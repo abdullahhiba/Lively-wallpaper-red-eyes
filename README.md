@@ -13,7 +13,7 @@ Glowing red eyes for your Windows desktop that follow your cursor, blink, look a
 ## Install
 
 1. Install [Lively Wallpaper](https://github.com/rocksdanister/lively).
-2. Download `RedEyesWallpaper.zip` from the [Releases page](https://github.com/abdullahhiba/Lively-wallpaper-red-eyes/releases). Don't unzip it.
+2. Download [RedEyesWallpaper.zip](https://github.com/abdullahhiba/Lively-wallpaper-red-eyes/raw/main/RedEyesWallpaper.zip). Don't unzip it.
 3. Drag the zip into the Lively window, or add it with the add wallpaper button.
 4. Click **Red Eyes Wallpaper** in your library.
 
